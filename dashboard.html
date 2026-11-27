@@ -183,6 +183,7 @@
         const helper = field === "Näyttötaso" ? helpButton("Arviointitutkimuksen näyttötaso Marylandin asteikolla. Mittaa sitä, kuinka vahvaa näyttöä tutkimus antaa vaikuttavuudesta.\n1. Korrelatiivinen, toimenpide ja vaste mitattu samalla hetkellä\n2. Vaste mitattu ennen ja jälkeen toimenpiteen vain koeryhmässä\n3. Ennen ja jälkeen -mittaukset koe- ja vertailuryhmässä, ei muiden riskitekijöiden vakiointia\n4. Ennen ja jälkeen -mittaukset koe- ja vertailuryhmässä, muiden riskitekijöiden vakiointia\n5. Satunnaistettu koeasetelma.", "Tietoa Näyttötaso-kategoriasta")
           : field === "Toimeenpanon onnistuminen" ? helpButton(processIntegrityHelp, "Tietoa Toimeenpanon onnistuminen -kategoriasta")
           : field === "Pohjoismaalaisuusaste" ? helpButton(nordicShareHelp, "Tietoa Pohjoismaalaisuusasteesta")
+          : field === "Toimen ikärajaus" ? helpButton("Nuorella tarkoitetaan alle 30-vuotiaita.", "Tietoa Toimen ikärajaus -kategoriasta")
           : "";
         let control;
         if (field === "Näyttötaso" && selected.value === "Vaikuttavuusarviointi") {
